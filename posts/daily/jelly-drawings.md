@@ -1,5 +1,8 @@
 ## 2026-12
 ![涂鸦](../../images/jelly-drawings/2026120301.png)
+![涂鸦](../../images/jelly-drawings/2026120801.png)
+![涂鸦](../../images/jelly-drawings/2026120802.png)
+![涂鸦](../../images/jelly-drawings/2026120803.png)
 
 ## 2026-11
 ![涂鸦](../../images/jelly-drawings/20261111-城堡.jpg)
